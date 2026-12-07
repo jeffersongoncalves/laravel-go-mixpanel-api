@@ -2,6 +2,10 @@
 
 # Laravel Go Mixpanel API
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-mixpanel-api?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-mixpanel-api/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-mixpanel-api/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-mixpanel-api?style=flat-square)](LICENSE.md)
+
 Mixpanel API client for [Laravel for Go](https://go.laravel.com): ingestion (track events, set profiles) and the query APIs (insights, funnels, retention, raw export).
 
 Go port of [jeffersongoncalves/laravel-mixpanel-api](https://github.com/jeffersongoncalves/laravel-mixpanel-api). Where the PHP package returns `null` on failure, every method here returns an `error`: an error status is a `*mixpanel.APIError` with the raw body, and a call whose credential is not configured is a `*mixpanel.MissingError`.
